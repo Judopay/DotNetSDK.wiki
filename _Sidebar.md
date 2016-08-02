@@ -17,4 +17,4 @@
 - [Void]()
 
 ## Additional resources
-- [Apple Pay]()
+- [Listing receipts]()
