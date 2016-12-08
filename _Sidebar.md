@@ -8,7 +8,7 @@
 - [Payment](Payment)
 - [Pre-Authorization](Pre-Authorization)
 - [Registering a card](Registering a Card)
-- [Token payment]()
+- [Token payment](Token payment)
 - [Token pre-authorization]()
 - [Collection]()
 - [Refund]()
