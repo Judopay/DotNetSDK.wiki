@@ -1,9 +1,8 @@
 ## Integration
-- [Integration]()
+- [Integration](Integration)
 
 ## Setup
-- [Initializing the SDK]()
-- [Additional configuration]()
+- [Initializing the SDK](Initializing the SDK)
 
 ## Testing payments
 - [Payment]()
