@@ -10,5 +10,5 @@
 - [Registering a card](Registering a Card)
 - [Token payment](Token payment)
 - [Token pre-authorization](Token pre-authorization)
-- [Collection]()
+- [Collection](Collection)
 - [Refund]()
