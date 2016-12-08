@@ -13,6 +13,3 @@
 - [Collection]()
 - [Refund]()
 - [Void]()
-
-## Additional resources
-- [Listing receipts]()
