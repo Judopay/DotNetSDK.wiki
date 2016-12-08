@@ -12,4 +12,3 @@
 - [Token pre-authorization]()
 - [Collection]()
 - [Refund]()
-- [Void]()
