@@ -6,7 +6,7 @@
 
 ## Testing payments
 - [Payment](Payment)
-- [Pre-Authorization]()
+- [Pre-Authorization](Pre-Authorization)
 - [Registering a card]()
 - [Token payment]()
 - [Token pre-authorization]()
