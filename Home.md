@@ -1,3 +1,6 @@
-Welcome to the DotNetSDK wiki! Currently under construction. Apologies for the inconvenience.
+# Judopay .NET SDK 
+Welcome to the Judo .NET SDK wiki!
 
-For further information and detail, please visit our [Documentation](https://www.judopay.com/docs/version-52/net/getting-started/) or the DotNetSDK [ReadMe file](https://github.com/JudoPay/DotNetSDK) in the main repository.
+The Judopay SDK provides you with ability to integrate card payments into your .NET project. Judo's SDK enables a faster, simpler and more secure payment experience within your app.
+
+For further information and detail, please visit the different sections on the menu or our [README](https://github.com/JudoPay/DotNetSDK/README.md) file in the main repository.
