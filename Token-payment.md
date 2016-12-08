@@ -1,6 +1,6 @@
 Create an intent for the Payment Activity with the required extras (the details in the following snippet are dummy data – use the data for your account instead):
 ```
-var TokenPaymentModel = new TokenPaymentModel
+var tokenPaymentModel = new TokenPaymentModel
 {
     //the value of the payment
     Amount = 1.01m,
