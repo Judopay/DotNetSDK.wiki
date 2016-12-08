@@ -21,7 +21,7 @@ var cardPreauthModel = new CardPaymentModel
     YourPaymentReference = "Payment523515",
 };
 
-client.Payments.Create(cardPaymentModel).ContinueWith(result =>
+client.Payments.Create(cardPreauthModel).ContinueWith(result =>
 {
     var paymentResult = result.Result;
 
