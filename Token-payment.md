@@ -20,7 +20,7 @@ var tokenPaymentModel = new TokenPaymentModel
     YourPaymentReference = "Payment523515",
 };
 
-client.Payments.Create(cardPaymentModel).ContinueWith(result =>
+client.Payments.Create(tokenPaymentModel).ContinueWith(result =>
 {
     var paymentResult = result.Result;
 
