@@ -7,3 +7,20 @@ When a user of your mobile app performs an action that triggers a payment on you
 2. With the `deviceIdentifier`, `key` and `value` returned, send these values up to your API.
 
 3. Include the DeviceDNA fields in the `clientDetails` model when performing a payment
+   ```c#
+   var cardPaymentModel = new CardPaymentModel
+   {
+       JudoId = "<JUDO_ID>",
+       Amount = 1.01m,
+       Currency = "GBP",
+       CardNumber = "4976000000000036",
+       ExpiryDate = "1215",
+       CV2 = "452",
+       YourConsumerReference = "<CONSUMER_REFERENCE>",
+       ClientDetails = new JObject(
+           new JProperty("key", key),
+           new JProperty("value", value),
+           new JProperty("deviceIdentifier", deviceIdentifier)
+       )
+   };
+```
