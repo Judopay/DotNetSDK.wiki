@@ -3,6 +3,7 @@
 
 ## Setup
 - [Initializing the SDK](Initializing the SDK)
+- [Providing the Device ID](Providing-the-Device-ID)
 
 ## Testing payments
 - [Payment](Payment)
