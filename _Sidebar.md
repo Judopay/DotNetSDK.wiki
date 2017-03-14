@@ -2,8 +2,8 @@
 - [Integration](Integration)
 
 ## Setup
-- [Initializing the SDK](Initializing the SDK)
-- [Providing the Device ID](Providing-the-Device-ID)
+- [Initializing the SDK](Initializing-the-SDK)
+- [JudoShield integration](JudoShield-integration)
 
 ## Testing payments
 - [Payment](Payment)
