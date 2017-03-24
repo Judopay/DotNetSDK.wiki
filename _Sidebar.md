@@ -3,7 +3,7 @@
 
 ## Setup
 - [Initializing the SDK](Initializing-the-SDK)
-- [JudoShield integration](JudoShield-integration)
+- [Device DNA integration](Device-DNA-integration)
 
 ## Testing payments
 - [Payment](Payment)
