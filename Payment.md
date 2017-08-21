@@ -1,5 +1,5 @@
 Create an intent for the Payment Activity with the required extras (the details in the following snippet are dummy data – use the data for your account instead):
-```
+```csharp
 var cardPaymentModel = new CardPaymentModel
 {
     //the value of the payment
@@ -7,28 +7,28 @@ var cardPaymentModel = new CardPaymentModel
     Currency = "GBP",
 
     // the card details
-    CardNumber = "4976000000000036",
-    ExpiryDate = "1215",
-    CV2 = "452",
+    CardNumber = "4976000000003436",
+    ExpiryDate = "1220",
+    Cv2 = "452",
 
     // identify the recipient
-    JudoId = "500017",
+    JudoId = YOUR_JUDO_ID,
 
     // provide an identifier for your customer
     YourConsumerReference = "MyCustomer004",
-
-    // provide an identifier for this payment
-    YourPaymentReference = "Payment523515",
 };
 
-client.Payments.Create(cardPaymentModel).ContinueWith(result =>
+var response = await client.PreAuths.Create(cardPaymentModel);
+if (response.HasError)
 {
-    var paymentResult = result.Result;
+    // Your error handling should go here.
+    // You can see more detailed about the error by looking at response.Error
+}
 
-    if (paymentResult.Response.Result == "Success")
-    {
-        Console.WriteLine("Payment successful. Transaction Reference {0}", paymentResult.Response.ReceiptId);
-    }
-
-});
+var receipt = response.Response as PaymentReceiptModel;
+if (receipt != null)
+{
+    // Deal with a successful payment.
+    Console.WriteLine("Payment successful. Transaction Reference {0}", receipt.ReceiptId);
+}
 ```
