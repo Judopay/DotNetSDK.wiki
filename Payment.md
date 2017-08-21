@@ -9,7 +9,7 @@ var cardPaymentModel = new CardPaymentModel
     // the card details
     CardNumber = "4976000000003436",
     ExpiryDate = "1220",
-    Cv2 = "452",
+    CV2 = "452",
 
     // identify the recipient
     JudoId = YOUR_JUDO_ID,
