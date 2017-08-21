@@ -1,25 +1,28 @@
 Create an intent for the Payment Activity with the required extras (the details in the following snippet are dummy data – use the data for your account instead):
-```
-var collectionModel= new CollectionModel
+
+A collection can only be performed on a successful pre-authorization. You will need the receiptId contained in the response from the pre-authorization.
+
+```csharp
+var collectionModel = new CollectionModel()
 {
-    //the receipt of the original payment
-    ReceiptID = 8654215,
+    //the receipt of the original pre-authorization
+    ReceiptId = receipt1.ReceiptId,
 
     // the amount to be collected
-    Amount = 12.25m
-
-    // provide an identifier for this payment
-    YourPaymentReference = "Payment523515",
+    Amount = 1.01m,
 };
 
-client.Payments.Create(collectionModel).ContinueWith(result =>
+var response = await client.Collections.Create(collectionModel);
+if (response.HasError)
 {
-    var paymentResult = result.Result;
+    // Your error handling should go here.
+    // You can see more detailed about the error by looking at response.Error
+}
 
-    if (paymentResult.Response.Result == "Success")
-    {
-        Console.WriteLine("Payment successful. Transaction Reference {0}", paymentResult.Response.ReceiptId);
-    }
-
-});
+var receipt = response.Response as PaymentReceiptModel;
+if (receipt != null)
+{
+    // Deal with a successful payment.
+    Console.WriteLine("Payment successful. Transaction Reference {0}", receipt.ReceiptId);
+}
 ```
