@@ -6,7 +6,7 @@ var cardToken = originalReceipt.CardDetails.CardToken;
 var consumerToken = originalReceipt.Consumer.ConsumerToken;
 ```
 
-Once you have retrieved these fields you can complete a token payment as follows
+You will need to provide the same "YourConsumerReference" as well as the fields retrieved above to complete a token payment.
 
 ```csharp
 var tokenPaymentModel = new TokenPaymentModel
@@ -24,6 +24,7 @@ var tokenPaymentModel = new TokenPaymentModel
 
     // provide an identifier for your customer
     ConsumerToken = consumerToken,
+    YourConsumerReference = yourConsumerReference,
 };
 
 var response = await client.Payments.Create(tokenPaymentModel);
