@@ -5,3 +5,11 @@ var client = JudoPaymentsFactory.Create(JudoPayDotNet.Enums.JudoEnvironment.Sand
 The default card networks supported by the SDK includes Visa, MasterCard, Maestro and AmEx.
 
 **Note:** Processing transactions with AmEx cards requires that your account supports it as well. Please contact us first if you are planning to accept AmEx.
+
+
+Please ensure you have specified the TLS version at the startup of your app.
+
+**Note:** Judopay only support TLS 1.2
+```
+ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
+```
