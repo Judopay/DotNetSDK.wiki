@@ -6,7 +6,7 @@ The default card networks supported by the SDK includes Visa, MasterCard, Maestr
 
 **Note:** Processing transactions with AmEx cards requires that your account supports it as well. Please contact us first if you are planning to accept AmEx.
 
-
+**Setting TLS**
 Please ensure you have specified the TLS version at the startup of your app.
 
 **Note:** Judopay only support TLS 1.2
