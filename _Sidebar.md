@@ -12,6 +12,6 @@
 - [Token payment](Token-payment)
 - [Token pre-authorization](Token-pre-authorization)
 - [Additions payment](Additions-payment)
-- [Additions pre-authorization](Additions-payment)
+- [Additions pre-authorization](Additions-pre-authorization)
 - [Collection](Collection)
 - [Refund](Refund)
