@@ -1,4 +1,4 @@
-Create an intent for the Payment Activity with the required extras (the details in the following snippet are dummy data – use the data for your account instead):
+Create an intent for the pre-authorization Activity with the required extras (the details in the following snippet are dummy data – use the data for your account instead):
 
 To do token pre-authorization you will need to store and retrieve two fields from the original receipt. These fields are the card token and the consumer token. 
 ```csharp
