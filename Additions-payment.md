@@ -1,9 +1,6 @@
 Create an intent for a Payment with the required extras (the details in the following snippet are dummy data – use the data for your account instead):
 
-To do additions payment you will need to use additions to create a one time token. This will be created on the client side and will need to be passed to your server in order to complete the payment.
-
-You will need to populate the fields with your own.
-
+To do additions payment you will need to use [additions](https://github.com/Judopay/Judopay-Additions) to create a one time token. This will be created on the client side and will need to be passed to your server in order to complete the payment.
 
 ```csharp
 var oneUseTokenModel = new OneTimePaymentModel
